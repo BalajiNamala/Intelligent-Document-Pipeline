@@ -1,0 +1,827 @@
+{
+  "schema_version": 2,
+  "dataset_version": "dev-v2",
+  "source_catalog_version": "dev-v1",
+  "split": "development",
+  "selection": "full",
+  "seed": 48127,
+  "catalog_sha256": "d0de8e7962061816710dcbecfcdce244881fbd378ff8dbc647ffa31fa46ea7e6",
+  "review_status": "pending_manual_review",
+  "environment": {
+    "python": "3.11.9",
+    "matplotlib": "3.8.3",
+    "pillow": "11.3.0",
+    "numpy": "1.26.4",
+    "freetype": "2.6.1",
+    "zlib": "1.3.1"
+  },
+  "page_size_pt": [
+    612,
+    792
+  ],
+  "image_dpi": 144,
+  "documents": [
+    {
+      "source_id": "dev-pro-01",
+      "visible_document_id": "VW-041/A",
+      "layout_family": "single_column_prose",
+      "template_id": "service_notice",
+      "instance": 1,
+      "page_ids": [
+        "dev-pro-01-p01",
+        "dev-pro-01-p02"
+      ],
+      "reference": {
+        "path": "dev-pro-01/reference.json",
+        "sha256": "796e1f8f094d733c46eb7583baf2e77b532d6fc2c42300add711aede1f86e2b6"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-01-p01",
+            "dev-pro-01-p02"
+          ],
+          "path": "dev-pro-01/native.pdf",
+          "sha256": "fb5e46cb876c2eb8b846287ff0f4f1b3ae27b7fcfa205a6fe18a4760ac2b4bd7"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-01-p01",
+            "dev-pro-01-p02"
+          ],
+          "path": "dev-pro-01/scanned.pdf",
+          "sha256": "a8dad44898d7c3da99ec08e264c1a6e83d622222eefa3d5599a560f40476140a"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-pro-01-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-pro-01/dev-pro-01-p01.png",
+          "sha256": "d7d4d13223688cb400a8a5894a71c922af91b00f5463c07a253461a5ef9f1aac"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-pro-01-p02"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-pro-01/dev-pro-01-p02.png",
+          "sha256": "a376d595931e3bd58be3569d496d2c429b64c5910299acf3ba79176807e26cbb"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-pro-02",
+      "visible_document_id": "FQ-038/B",
+      "layout_family": "single_column_prose",
+      "template_id": "service_notice",
+      "instance": 2,
+      "page_ids": [
+        "dev-pro-02-p01",
+        "dev-pro-02-p02"
+      ],
+      "reference": {
+        "path": "dev-pro-02/reference.json",
+        "sha256": "e9f1d95dea22990b902fbd4a8115ec7b4ee32c8f70447f3bbea1bb05fae3f206"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-02-p01",
+            "dev-pro-02-p02"
+          ],
+          "path": "dev-pro-02/native.pdf",
+          "sha256": "9e311848c924943c8864a4595126f75566103093215a60cc7642992afe79b664"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-02-p01",
+            "dev-pro-02-p02"
+          ],
+          "path": "dev-pro-02/scanned.pdf",
+          "sha256": "ec24ee0310c55efb6291d6c53f6d0360fb288dd8fd0498fbd16089fe4cc35c43"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-pro-02-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": -0.45,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-pro-02/dev-pro-02-p01.png",
+          "sha256": "3d244400a165f7d65402c6b40148518804a2e06731bc26010fd4cb153118be07"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-pro-02-p02"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": 0.3,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-pro-02/dev-pro-02-p02.png",
+          "sha256": "cad77f192af0f69fc7d0ac4043425536131ae5598742f32b4d2ec4590abdf571"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-pro-03",
+      "visible_document_id": "DW-092/C",
+      "layout_family": "single_column_prose",
+      "template_id": "handover_letter",
+      "instance": 1,
+      "page_ids": [
+        "dev-pro-03-p01"
+      ],
+      "reference": {
+        "path": "dev-pro-03/reference.json",
+        "sha256": "952d927611562110944b06ee446917b121c4fbdbb8b87bf0d890b04dcc2915b6"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-03-p01"
+          ],
+          "path": "dev-pro-03/native.pdf",
+          "sha256": "789f4362b500741f77a01a363374f7987095d72d0260ff2d5f75c3806f7c014f"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-03-p01"
+          ],
+          "path": "dev-pro-03/scanned.pdf",
+          "sha256": "6ec4679c0c3d7d49732a2d02bdf8631ab44b70761b5447a18f3c6d45a2910e98"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-pro-03-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-pro-03/dev-pro-03-p01.png",
+          "sha256": "5fe86812ece2ba897ca771c5f90a330890eb2a68a9e9ab70358919ccb697f17d"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-pro-04",
+      "visible_document_id": "TS-106/D",
+      "layout_family": "single_column_prose",
+      "template_id": "handover_letter",
+      "instance": 2,
+      "page_ids": [
+        "dev-pro-04-p01"
+      ],
+      "reference": {
+        "path": "dev-pro-04/reference.json",
+        "sha256": "08c071863ce45e5a0e8ddeac9d234882f020090437745a55489ae374166c244d"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-04-p01"
+          ],
+          "path": "dev-pro-04/native.pdf",
+          "sha256": "ab8098beb357c2068a73b134055cdfa20d4b6426a03022af3e67c36cf6e0af77"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-pro-04-p01"
+          ],
+          "path": "dev-pro-04/scanned.pdf",
+          "sha256": "86a03255b1365f067cda78bd8db5cce72fb2f74da8fb1dbbd80859fb0557c18d"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-pro-04-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": 0.45,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-pro-04/dev-pro-04-p01.png",
+          "sha256": "7e59b1cea79017ce5b9073770a688cce2730108c2c2b7d5855f4140e0655f483"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-fld-01",
+      "visible_document_id": "BF-007/B",
+      "layout_family": "labeled_fields",
+      "template_id": "intake_form",
+      "instance": 1,
+      "page_ids": [
+        "dev-fld-01-p01"
+      ],
+      "reference": {
+        "path": "dev-fld-01/reference.json",
+        "sha256": "6f38b768768d1f266018839a838d6665f35aa9aba11ef8192ef5ea2f291647bd"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-01-p01"
+          ],
+          "path": "dev-fld-01/native.pdf",
+          "sha256": "88ceba124cdd4ddbf51f9c6273c913992c49f5a19759666132ce22a848ed242f"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-01-p01"
+          ],
+          "path": "dev-fld-01/scanned.pdf",
+          "sha256": "13040c3bc5bad5926f9095c64cc0ddf6585fafe4e2e4d6bc774a09b2e2c7e28e"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-fld-01-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": -0.3,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-fld-01/dev-fld-01-p01.png",
+          "sha256": "8e74abb264b7de4fcff968afdc4cd67f742112bbf6f2bad9e7342a4d0b14e92e"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-fld-02",
+      "visible_document_id": "MQ-035/D",
+      "layout_family": "labeled_fields",
+      "template_id": "intake_form",
+      "instance": 2,
+      "page_ids": [
+        "dev-fld-02-p01"
+      ],
+      "reference": {
+        "path": "dev-fld-02/reference.json",
+        "sha256": "4ad91bd540c9babe1176f9cf2146b3c5d99dee9c5bb925341a0439b396a35cbb"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-02-p01"
+          ],
+          "path": "dev-fld-02/native.pdf",
+          "sha256": "bde0eac36a1a47828b4c043ba94ba88265653dd05fb8846a49144bcf9b1da359"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-02-p01"
+          ],
+          "path": "dev-fld-02/scanned.pdf",
+          "sha256": "e2dbfd1cc790fbdfc4f8e8315611fc8d18611566bfacfb52f552d82f61a33184"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-fld-02-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-fld-02/dev-fld-02-p01.png",
+          "sha256": "45bd8c203df51004096be8ef5d8ec88d17ccb0a93e54f84990c7c7c886afc98f"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-fld-03",
+      "visible_document_id": "KS-019/A",
+      "layout_family": "labeled_fields",
+      "template_id": "release_slip",
+      "instance": 1,
+      "page_ids": [
+        "dev-fld-03-p01"
+      ],
+      "reference": {
+        "path": "dev-fld-03/reference.json",
+        "sha256": "afc377c7627c5f8415ee8a0ecef0c28df258bd117260d0aab81feb848e4b974e"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-03-p01"
+          ],
+          "path": "dev-fld-03/native.pdf",
+          "sha256": "42ec55ab1c784a6b62a6cdab3ceced57118e8cbae54fae08fbb6bb82ee4139b3"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-03-p01"
+          ],
+          "path": "dev-fld-03/scanned.pdf",
+          "sha256": "cee772d5df073ac4e703b669de3fd788a27c5ba21b7a61a2f330d8d885323dc8"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-fld-03-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": 0.45,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-fld-03/dev-fld-03-p01.png",
+          "sha256": "6fee8738dedb85759d98651dca28ee89bf9b809cd5d6c3b8985dfe55139404b1"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-fld-04",
+      "visible_document_id": "LS-081/F",
+      "layout_family": "labeled_fields",
+      "template_id": "release_slip",
+      "instance": 2,
+      "page_ids": [
+        "dev-fld-04-p01"
+      ],
+      "reference": {
+        "path": "dev-fld-04/reference.json",
+        "sha256": "185b96cc3dcbcb57b46a14d56350c94bda1e929b7996e0500149ff1a21e4721a"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-04-p01"
+          ],
+          "path": "dev-fld-04/native.pdf",
+          "sha256": "eb17269ce915250a8e69c9d20ee5641c87b6b7f0ad3a35c68c45e9d130ac348d"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-fld-04-p01"
+          ],
+          "path": "dev-fld-04/scanned.pdf",
+          "sha256": "471a722d69bd3b6ce96774294f4c976b04bf02ef726b6fa31e73924f8cbf64db"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-fld-04-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-fld-04/dev-fld-04-p01.png",
+          "sha256": "9542b1e65f603a6cfd03b9acccd951dc3c2f4c88fd75eea894f52b02dd435daa"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-col-01",
+      "visible_document_id": "LF-018/C",
+      "layout_family": "multi_column_text",
+      "template_id": "field_bulletin",
+      "instance": 1,
+      "page_ids": [
+        "dev-col-01-p01"
+      ],
+      "reference": {
+        "path": "dev-col-01/reference.json",
+        "sha256": "a9b00eb49069b7c6c68ece3022c71920f50825d226509e9d0699415c6cf2f1c3"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-01-p01"
+          ],
+          "path": "dev-col-01/native.pdf",
+          "sha256": "b0e6b6137124a8dc145821a03749a4edd624d6df94d7ff8c621a0d0069440e9c"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-01-p01"
+          ],
+          "path": "dev-col-01/scanned.pdf",
+          "sha256": "0bac3b8c13a8d9191c2a15270d5efb8f06af05d63798943871bc55c521d114d2"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-col-01-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": 0.3,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-col-01/dev-col-01-p01.png",
+          "sha256": "eea8edc23e37519d0c020f4ad4edc95a4b937f9d828a52d1e74bdb79e1127610"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-col-02",
+      "visible_document_id": "MF-067/J",
+      "layout_family": "multi_column_text",
+      "template_id": "field_bulletin",
+      "instance": 2,
+      "page_ids": [
+        "dev-col-02-p01"
+      ],
+      "reference": {
+        "path": "dev-col-02/reference.json",
+        "sha256": "29c9bbf20e2b6d23b13f48bd383aadc47f050469f31f18a21f777187e87cd933"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-02-p01"
+          ],
+          "path": "dev-col-02/native.pdf",
+          "sha256": "70e0182d61c8d554bcc84ae606c710d89e0afce74609122f1a57709f872840f1"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-02-p01"
+          ],
+          "path": "dev-col-02/scanned.pdf",
+          "sha256": "71c200434db7f219a73742c96a48deb618d60a39421279b2b4ddc8fefda8b306"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-col-02-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-col-02/dev-col-02-p01.png",
+          "sha256": "cb532da3e863d7f985023201257c553d8bd45810815a7303286ceb4d0cb63fcf"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-col-03",
+      "visible_document_id": "SL-062/H",
+      "layout_family": "multi_column_text",
+      "template_id": "workshop_digest",
+      "instance": 1,
+      "page_ids": [
+        "dev-col-03-p01"
+      ],
+      "reference": {
+        "path": "dev-col-03/reference.json",
+        "sha256": "02b38c847bccf024ab071fde723344a7b542e178f527527d0c2b3df95c77f348"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-03-p01"
+          ],
+          "path": "dev-col-03/native.pdf",
+          "sha256": "97ce293b3a110c13ca96eb44a5757001a168f574bdb49e7c1f678e99a5dff1c2"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-03-p01"
+          ],
+          "path": "dev-col-03/scanned.pdf",
+          "sha256": "bff6e4e698f9616960a981af09584811c96f4b3cdf73e24cb0144661a4e8f4a6"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-col-03-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": -0.3,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-col-03/dev-col-03-p01.png",
+          "sha256": "4dc74a63900cf6d71464db962616e6df5c4269bb3c1e2af8aea6cf9248b77ab6"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-col-04",
+      "visible_document_id": "QP-104/K",
+      "layout_family": "multi_column_text",
+      "template_id": "workshop_digest",
+      "instance": 2,
+      "page_ids": [
+        "dev-col-04-p01"
+      ],
+      "reference": {
+        "path": "dev-col-04/reference.json",
+        "sha256": "d7d378402d0b47638d5c90cc5c57e71e3b564991de5b9479bdf3018292874602"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-04-p01"
+          ],
+          "path": "dev-col-04/native.pdf",
+          "sha256": "7d450d6bcb18a2ba7664dd0dec46967f8f1e78b58de03bd9773becc6e25395a3"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-col-04-p01"
+          ],
+          "path": "dev-col-04/scanned.pdf",
+          "sha256": "979682ea2964ca2f7f89194511c6402d4cf71f4d1822af0006a3a2e3659b22ee"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-col-04-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-col-04/dev-col-04-p01.png",
+          "sha256": "3f7997b65ab444d598f5777d835c81bc028eca7218d8cd6a3bb4b92932a236e6"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-tab-01",
+      "visible_document_id": "AQ-024/R",
+      "layout_family": "tables_with_text",
+      "template_id": "dispatch_register",
+      "instance": 1,
+      "page_ids": [
+        "dev-tab-01-p01"
+      ],
+      "reference": {
+        "path": "dev-tab-01/reference.json",
+        "sha256": "31fc98f272779076795e98c260663d75273cefcce575c60381b0ecb3d1c281a4"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-01-p01"
+          ],
+          "path": "dev-tab-01/native.pdf",
+          "sha256": "8de26190162db6cb7fff61fcaa93e1aa7af832ff7c1b5b71a7d36c1dacac35cb"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-01-p01"
+          ],
+          "path": "dev-tab-01/scanned.pdf",
+          "sha256": "184730c49788a5109f58178af67cb67ccfac67815a9ab899dbe56f8d106e45d7"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-tab-01-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-tab-01/dev-tab-01-p01.png",
+          "sha256": "65367d8f8259bfb4cfcae298041964f56d49e4f10d89c12b0a752b67622d695e"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-tab-02",
+      "visible_document_id": "WF-016/V",
+      "layout_family": "tables_with_text",
+      "template_id": "dispatch_register",
+      "instance": 2,
+      "page_ids": [
+        "dev-tab-02-p01"
+      ],
+      "reference": {
+        "path": "dev-tab-02/reference.json",
+        "sha256": "f59a96900cc894521ed78db6be12f090d4b848c2c62d2774b3c9a500b6b09c53"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-02-p01"
+          ],
+          "path": "dev-tab-02/native.pdf",
+          "sha256": "e0510da33ff12c5f567ad46b336c0a88381f286fd8a646040b13a3fecb9271af"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-02-p01"
+          ],
+          "path": "dev-tab-02/scanned.pdf",
+          "sha256": "81a78367d463fe93e27f7fcfb5e95aecf4bc1ef864b3c1e846d8ab9eb798c328"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-tab-02-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": -0.3,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-tab-02/dev-tab-02-p01.png",
+          "sha256": "827f71a8c1bf72ebb5ada109c268af19b5a63bf77183da7f273f07a999a6813f"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-tab-03",
+      "visible_document_id": "RV-022/Q",
+      "layout_family": "tables_with_text",
+      "template_id": "stock_count",
+      "instance": 1,
+      "page_ids": [
+        "dev-tab-03-p01"
+      ],
+      "reference": {
+        "path": "dev-tab-03/reference.json",
+        "sha256": "63d4160424c6ed91f61d5386ff8dae4427fa8be068e939bb75c7e90f5a95f115"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-03-p01"
+          ],
+          "path": "dev-tab-03/native.pdf",
+          "sha256": "6475af013ef581ee12274290441bd7ff51010c41d11893f2b7e0cb054bbba42f"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-03-p01"
+          ],
+          "path": "dev-tab-03/scanned.pdf",
+          "sha256": "89b01d83878ae22439a158d6d64fa5b52af212c741e1a5a03456333d6625cb0c"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-tab-03-p01"
+          ],
+          "scan_profile": {
+            "name": "clean_grayscale",
+            "rotation_degrees": 0,
+            "blur_radius_px": 0
+          },
+          "path": "dev-tab-03/dev-tab-03-p01.png",
+          "sha256": "66068f4bc018d38561aadd991a9bd58c83767ba116af1277a693945e5d6ddc6a"
+        }
+      ]
+    },
+    {
+      "source_id": "dev-tab-04",
+      "visible_document_id": "FB-003/T",
+      "layout_family": "tables_with_text",
+      "template_id": "stock_count",
+      "instance": 2,
+      "page_ids": [
+        "dev-tab-04-p01"
+      ],
+      "reference": {
+        "path": "dev-tab-04/reference.json",
+        "sha256": "c5c5114ad5fa97e331ff1202d819c9dd07884f259a768d56f232e0203453364d"
+      },
+      "variants": [
+        {
+          "input_format": "native_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-04-p01"
+          ],
+          "path": "dev-tab-04/native.pdf",
+          "sha256": "a2e058a0d2599d138ba1ae3acaf835f5f3b2d87d3d90b9e13d88db227fde5678"
+        },
+        {
+          "input_format": "scanned_pdf",
+          "media_type": "application/pdf",
+          "page_ids": [
+            "dev-tab-04-p01"
+          ],
+          "path": "dev-tab-04/scanned.pdf",
+          "sha256": "17a539a435c5b8cac3790ffbbd897f6f84f0a8e2ae198f07f6cd3351e55dcc81"
+        },
+        {
+          "input_format": "page_image",
+          "media_type": "image/png",
+          "page_ids": [
+            "dev-tab-04-p01"
+          ],
+          "scan_profile": {
+            "name": "mild_skew_blur",
+            "rotation_degrees": 0.3,
+            "blur_radius_px": 0.45
+          },
+          "path": "dev-tab-04/dev-tab-04-p01.png",
+          "sha256": "a66fd455a494c945b040da03929073c3a31aa99c2858592fb746ebb153e94162"
+        }
+      ]
+    }
+  ]
+}

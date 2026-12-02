@@ -1,0 +1,124 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-fld-03",
+  "visible_document_id": "KS-019/A",
+  "layout_family": "labeled_fields",
+  "template_id": "release_slip",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-fld-03-p01",
+      "page_number": 1,
+      "text": "Kestrelfen Stores\nMaterial release slip\nKS-019/A  /  2033-03-07\nRelease identifier\tKS-019/A\nReceiving depot\tWest Rill Depot\nReleased material\tTest weight\nIssue mass\t3.05 kg\nScale correction\t-0.01 kg\nThe receiving clerk retains this slip. Copy the sign of the scale correction into the release ledger.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Kestrelfen Stores"
+        },
+        {
+          "block_id": "title",
+          "text": "Material release slip"
+        },
+        {
+          "block_id": "edition",
+          "text": "KS-019/A  /  2033-03-07"
+        },
+        {
+          "block_id": "field_1",
+          "text": "Release identifier\tKS-019/A",
+          "cells": [
+            "Release identifier",
+            "KS-019/A"
+          ]
+        },
+        {
+          "block_id": "field_2",
+          "text": "Receiving depot\tWest Rill Depot",
+          "cells": [
+            "Receiving depot",
+            "West Rill Depot"
+          ]
+        },
+        {
+          "block_id": "field_3",
+          "text": "Released material\tTest weight",
+          "cells": [
+            "Released material",
+            "Test weight"
+          ]
+        },
+        {
+          "block_id": "field_4",
+          "text": "Issue mass\t3.05 kg",
+          "cells": [
+            "Issue mass",
+            "3.05 kg"
+          ]
+        },
+        {
+          "block_id": "field_5",
+          "text": "Scale correction\t-0.01 kg",
+          "cells": [
+            "Scale correction",
+            "-0.01 kg"
+          ]
+        },
+        {
+          "block_id": "note",
+          "text": "The receiving clerk retains this slip. Copy the sign of the scale correction into the release ledger."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-fld-03-p01/edition/0",
+          "kind": "identifier",
+          "text": "KS-019/A",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-fld-03-p01/edition/13",
+          "kind": "date",
+          "text": "2033-03-07",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-fld-03-p01/field_1/19",
+          "kind": "identifier",
+          "text": "KS-019/A",
+          "block_id": "field_1",
+          "start": 19,
+          "end": 27,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-fld-03-p01/field_4/11",
+          "kind": "quantity",
+          "text": "3.05 kg",
+          "block_id": "field_4",
+          "start": 11,
+          "end": 18,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-fld-03-p01/field_5/17",
+          "kind": "quantity",
+          "text": "-0.01 kg",
+          "block_id": "field_5",
+          "start": 17,
+          "end": 25,
+          "cell_index": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "split": "development",
+  "source_id": "dev-fld-01",
+  "layout_family": "labeled_fields",
+  "template_id": "intake_form",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-fld-01-p01",
+      "page_number": 1,
+      "text": "Brindlefen Sample Office\nSample intake record\nBF-007/B  /  2032-05-09\nSample identifier\tBF-007/B\nCollection site\tWrenfold Bay\nMaterial\tSilt vial\nReceived mass\t0.75 kg\nBalance offset\t-0.05 kg\nKeep the signed balance offset with the original mass reading. File this record with the receiving copy.\ndev-fld-01-p01",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Brindlefen Sample Office"
+        },
+        {
+          "block_id": "title",
+          "text": "Sample intake record"
+        },
+        {
+          "block_id": "edition",
+          "text": "BF-007/B  /  2032-05-09"
+        },
+        {
+          "block_id": "field_1",
+          "text": "Sample identifier\tBF-007/B",
+          "cells": [
+            "Sample identifier",
+            "BF-007/B"
+          ]
+        },
+        {
+          "block_id": "field_2",
+          "text": "Collection site\tWrenfold Bay",
+          "cells": [
+            "Collection site",
+            "Wrenfold Bay"
+          ]
+        },
+        {
+          "block_id": "field_3",
+          "text": "Material\tSilt vial",
+          "cells": [
+            "Material",
+            "Silt vial"
+          ]
+        },
+        {
+          "block_id": "field_4",
+          "text": "Received mass\t0.75 kg",
+          "cells": [
+            "Received mass",
+            "0.75 kg"
+          ]
+        },
+        {
+          "block_id": "field_5",
+          "text": "Balance offset\t-0.05 kg",
+          "cells": [
+            "Balance offset",
+            "-0.05 kg"
+          ]
+        },
+        {
+          "block_id": "note",
+          "text": "Keep the signed balance offset with the original mass reading. File this record with the receiving copy."
+        },
+        {
+          "block_id": "folio",
+          "text": "dev-fld-01-p01"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "kind": "identifier",
+          "text": "BF-007/B"
+        },
+        {
+          "kind": "date",
+          "text": "2032-05-09"
+        },
+        {
+          "kind": "quantity",
+          "text": "0.75 kg"
+        },
+        {
+          "kind": "quantity",
+          "text": "-0.05 kg"
+        }
+      ]
+    }
+  ]
+}

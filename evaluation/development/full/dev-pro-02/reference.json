@@ -1,0 +1,166 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-pro-02",
+  "visible_document_id": "FQ-038/B",
+  "layout_family": "single_column_prose",
+  "template_id": "service_notice",
+  "instance": 2,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-pro-02-p01",
+      "page_number": 1,
+      "text": "Fernquay Map Library\nTemporary room closure\nFQ-038/B  /  2032-06-23\nThe Lantern Gallery will close at 14:30 on 2032-06-23 while the stewards move the map cabinets. Items already set aside for collection will remain available at the front counter.\nThe side passage must retain a clearance of 0.85 m. Please keep bags, folding chairs and book boxes inside the marked storage area. The passage is the only route to the copy desk during the move.\nVisitors collecting a reserved item should give the counter steward reference FQ-038/B. The reference covers this closure only. Reservations for the other rooms keep their original collection dates.\nPage 1 of 2",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Fernquay Map Library"
+        },
+        {
+          "block_id": "title",
+          "text": "Temporary room closure"
+        },
+        {
+          "block_id": "edition",
+          "text": "FQ-038/B  /  2032-06-23"
+        },
+        {
+          "block_id": "notice",
+          "text": "The Lantern Gallery will close at 14:30 on 2032-06-23 while the stewards move the map cabinets. Items already set aside for collection will remain available at the front counter."
+        },
+        {
+          "block_id": "access",
+          "text": "The side passage must retain a clearance of 0.85 m. Please keep bags, folding chairs and book boxes inside the marked storage area. The passage is the only route to the copy desk during the move."
+        },
+        {
+          "block_id": "collection",
+          "text": "Visitors collecting a reserved item should give the counter steward reference FQ-038/B. The reference covers this closure only. Reservations for the other rooms keep their original collection dates."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 2"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-pro-02-p01/edition/0",
+          "kind": "identifier",
+          "text": "FQ-038/B",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-pro-02-p01/edition/13",
+          "kind": "date",
+          "text": "2032-06-23",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-pro-02-p01/notice/34",
+          "kind": "time",
+          "text": "14:30",
+          "block_id": "notice",
+          "start": 34,
+          "end": 39
+        },
+        {
+          "occurrence_id": "dev-pro-02-p01/notice/43",
+          "kind": "date",
+          "text": "2032-06-23",
+          "block_id": "notice",
+          "start": 43,
+          "end": 53
+        },
+        {
+          "occurrence_id": "dev-pro-02-p01/access/44",
+          "kind": "quantity",
+          "text": "0.85 m",
+          "block_id": "access",
+          "start": 44,
+          "end": 50
+        },
+        {
+          "occurrence_id": "dev-pro-02-p01/collection/78",
+          "kind": "identifier",
+          "text": "FQ-038/B",
+          "block_id": "collection",
+          "start": 78,
+          "end": 86
+        }
+      ]
+    },
+    {
+      "page_id": "dev-pro-02-p02",
+      "page_number": 2,
+      "text": "Fernquay Map Library\nReopening instructions\nFQ-038/B  /  2032-06-23\nBefore unlocking the Lantern Gallery, walk from the door to the copy desk and measure the clear passage again. Record the narrowest point beside the original 0.85 m clearance entry.\nInspect the map cabinets for loose fittings. If a fitting shifts, leave the room closed and attach a note to record FQ-038/B. Write the item location in full so the evening steward can find it.\nOnce the passage and fittings have been checked, return the key to the front counter. The counter steward will enter the actual opening time in the room ledger and remove the closure notice.\nPage 2 of 2",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Fernquay Map Library"
+        },
+        {
+          "block_id": "title",
+          "text": "Reopening instructions"
+        },
+        {
+          "block_id": "edition",
+          "text": "FQ-038/B  /  2032-06-23"
+        },
+        {
+          "block_id": "check",
+          "text": "Before unlocking the Lantern Gallery, walk from the door to the copy desk and measure the clear passage again. Record the narrowest point beside the original 0.85 m clearance entry."
+        },
+        {
+          "block_id": "record",
+          "text": "Inspect the map cabinets for loose fittings. If a fitting shifts, leave the room closed and attach a note to record FQ-038/B. Write the item location in full so the evening steward can find it."
+        },
+        {
+          "block_id": "finish",
+          "text": "Once the passage and fittings have been checked, return the key to the front counter. The counter steward will enter the actual opening time in the room ledger and remove the closure notice."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 2 of 2"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-pro-02-p02/edition/0",
+          "kind": "identifier",
+          "text": "FQ-038/B",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-pro-02-p02/edition/13",
+          "kind": "date",
+          "text": "2032-06-23",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-pro-02-p02/check/158",
+          "kind": "quantity",
+          "text": "0.85 m",
+          "block_id": "check",
+          "start": 158,
+          "end": 164
+        },
+        {
+          "occurrence_id": "dev-pro-02-p02/record/116",
+          "kind": "identifier",
+          "text": "FQ-038/B",
+          "block_id": "record",
+          "start": 116,
+          "end": 124
+        }
+      ]
+    }
+  ]
+}

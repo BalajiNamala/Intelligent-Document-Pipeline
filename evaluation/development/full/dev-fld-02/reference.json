@@ -1,0 +1,124 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-fld-02",
+  "visible_document_id": "MQ-035/D",
+  "layout_family": "labeled_fields",
+  "template_id": "intake_form",
+  "instance": 2,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-fld-02-p01",
+      "page_number": 1,
+      "text": "Mossquill Sample Office\nSample intake record\nMQ-035/D  /  2032-08-14\nSample identifier\tMQ-035/D\nCollection site\tDapplemere Bay\nMaterial\tClay pouch\nReceived mass\t1.20 kg\nBalance offset\t+0.02 kg\nKeep the signed balance offset with the original mass reading. File this record with the receiving copy.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Mossquill Sample Office"
+        },
+        {
+          "block_id": "title",
+          "text": "Sample intake record"
+        },
+        {
+          "block_id": "edition",
+          "text": "MQ-035/D  /  2032-08-14"
+        },
+        {
+          "block_id": "field_1",
+          "text": "Sample identifier\tMQ-035/D",
+          "cells": [
+            "Sample identifier",
+            "MQ-035/D"
+          ]
+        },
+        {
+          "block_id": "field_2",
+          "text": "Collection site\tDapplemere Bay",
+          "cells": [
+            "Collection site",
+            "Dapplemere Bay"
+          ]
+        },
+        {
+          "block_id": "field_3",
+          "text": "Material\tClay pouch",
+          "cells": [
+            "Material",
+            "Clay pouch"
+          ]
+        },
+        {
+          "block_id": "field_4",
+          "text": "Received mass\t1.20 kg",
+          "cells": [
+            "Received mass",
+            "1.20 kg"
+          ]
+        },
+        {
+          "block_id": "field_5",
+          "text": "Balance offset\t+0.02 kg",
+          "cells": [
+            "Balance offset",
+            "+0.02 kg"
+          ]
+        },
+        {
+          "block_id": "note",
+          "text": "Keep the signed balance offset with the original mass reading. File this record with the receiving copy."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-fld-02-p01/edition/0",
+          "kind": "identifier",
+          "text": "MQ-035/D",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-fld-02-p01/edition/13",
+          "kind": "date",
+          "text": "2032-08-14",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-fld-02-p01/field_1/18",
+          "kind": "identifier",
+          "text": "MQ-035/D",
+          "block_id": "field_1",
+          "start": 18,
+          "end": 26,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-fld-02-p01/field_4/14",
+          "kind": "quantity",
+          "text": "1.20 kg",
+          "block_id": "field_4",
+          "start": 14,
+          "end": 21,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-fld-02-p01/field_5/15",
+          "kind": "quantity",
+          "text": "+0.02 kg",
+          "block_id": "field_5",
+          "start": 15,
+          "end": 23,
+          "cell_index": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-tab-04",
+  "visible_document_id": "FB-003/T",
+  "layout_family": "tables_with_text",
+  "template_id": "stock_count",
+  "instance": 2,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-tab-04-p01",
+      "page_number": 1,
+      "text": "Fallowbraid Supply Room\nShelf stock count\nFB-003/T  /  2033-11-03\nThe stock below was counted at Sparrowick Loft. Each item was weighed before it returned to the shelf.\nMaterial\tShelf tag\tUnit mass\tOn hand\nSlate tiles\tSW-08/K\t2.30 kg\t9\nCork stops\tSW-80/L\t0.08 kg\t14\nIron clips\tSW-81/M\t0.32 kg\t11\nThe shelf tag identifies the storage position. Quantities refer to individual pieces.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Fallowbraid Supply Room"
+        },
+        {
+          "block_id": "title",
+          "text": "Shelf stock count"
+        },
+        {
+          "block_id": "edition",
+          "text": "FB-003/T  /  2033-11-03"
+        },
+        {
+          "block_id": "lead",
+          "text": "The stock below was counted at Sparrowick Loft. Each item was weighed before it returned to the shelf."
+        },
+        {
+          "block_id": "table_header",
+          "text": "Material\tShelf tag\tUnit mass\tOn hand",
+          "cells": [
+            "Material",
+            "Shelf tag",
+            "Unit mass",
+            "On hand"
+          ]
+        },
+        {
+          "block_id": "row_1",
+          "text": "Slate tiles\tSW-08/K\t2.30 kg\t9",
+          "cells": [
+            "Slate tiles",
+            "SW-08/K",
+            "2.30 kg",
+            "9"
+          ]
+        },
+        {
+          "block_id": "row_2",
+          "text": "Cork stops\tSW-80/L\t0.08 kg\t14",
+          "cells": [
+            "Cork stops",
+            "SW-80/L",
+            "0.08 kg",
+            "14"
+          ]
+        },
+        {
+          "block_id": "row_3",
+          "text": "Iron clips\tSW-81/M\t0.32 kg\t11",
+          "cells": [
+            "Iron clips",
+            "SW-81/M",
+            "0.32 kg",
+            "11"
+          ]
+        },
+        {
+          "block_id": "note",
+          "text": "The shelf tag identifies the storage position. Quantities refer to individual pieces."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-tab-04-p01/edition/0",
+          "kind": "identifier",
+          "text": "FB-003/T",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/edition/13",
+          "kind": "date",
+          "text": "2033-11-03",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_1/12",
+          "kind": "identifier",
+          "text": "SW-08/K",
+          "block_id": "row_1",
+          "start": 12,
+          "end": 19,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_1/20",
+          "kind": "quantity",
+          "text": "2.30 kg",
+          "block_id": "row_1",
+          "start": 20,
+          "end": 27,
+          "cell_index": 2
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_1/28",
+          "kind": "count",
+          "text": "9",
+          "block_id": "row_1",
+          "start": 28,
+          "end": 29,
+          "cell_index": 3
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_2/11",
+          "kind": "identifier",
+          "text": "SW-80/L",
+          "block_id": "row_2",
+          "start": 11,
+          "end": 18,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_2/19",
+          "kind": "quantity",
+          "text": "0.08 kg",
+          "block_id": "row_2",
+          "start": 19,
+          "end": 26,
+          "cell_index": 2
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_2/27",
+          "kind": "count",
+          "text": "14",
+          "block_id": "row_2",
+          "start": 27,
+          "end": 29,
+          "cell_index": 3
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_3/11",
+          "kind": "identifier",
+          "text": "SW-81/M",
+          "block_id": "row_3",
+          "start": 11,
+          "end": 18,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_3/19",
+          "kind": "quantity",
+          "text": "0.32 kg",
+          "block_id": "row_3",
+          "start": 19,
+          "end": 26,
+          "cell_index": 2
+        },
+        {
+          "occurrence_id": "dev-tab-04-p01/row_3/27",
+          "kind": "count",
+          "text": "11",
+          "block_id": "row_3",
+          "start": 27,
+          "end": 29,
+          "cell_index": 3
+        }
+      ]
+    }
+  ]
+}

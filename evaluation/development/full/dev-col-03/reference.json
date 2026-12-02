@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-col-03",
+  "visible_document_id": "SL-062/H",
+  "layout_family": "multi_column_text",
+  "template_id": "workshop_digest",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-col-03-p01",
+      "page_number": 1,
+      "text": "Sedgewick Loom House\nWorkshop digest\nSL-062/H  /  2033-04-19\nThe open session at Flaxmere Hall brought the cutting and finishing teams together for a short review.\nAt the bench\nThe team laid out the woven bands at 13:10. They kept one piece at its original length of 0.90 m for comparison.\nFrom the ledger\nThe signed sample is filed under SL-062/H. Its label follows the piece through trimming and the final inspection.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Sedgewick Loom House"
+        },
+        {
+          "block_id": "title",
+          "text": "Workshop digest"
+        },
+        {
+          "block_id": "edition",
+          "text": "SL-062/H  /  2033-04-19"
+        },
+        {
+          "block_id": "lead",
+          "text": "The open session at Flaxmere Hall brought the cutting and finishing teams together for a short review."
+        },
+        {
+          "block_id": "left_title",
+          "text": "At the bench"
+        },
+        {
+          "block_id": "left_1",
+          "text": "The team laid out the woven bands at 13:10. They kept one piece at its original length of 0.90 m for comparison."
+        },
+        {
+          "block_id": "right_title",
+          "text": "From the ledger"
+        },
+        {
+          "block_id": "right_1",
+          "text": "The signed sample is filed under SL-062/H. Its label follows the piece through trimming and the final inspection."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-col-03-p01/edition/0",
+          "kind": "identifier",
+          "text": "SL-062/H",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-col-03-p01/edition/13",
+          "kind": "date",
+          "text": "2033-04-19",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-col-03-p01/left_1/37",
+          "kind": "time",
+          "text": "13:10",
+          "block_id": "left_1",
+          "start": 37,
+          "end": 42
+        },
+        {
+          "occurrence_id": "dev-col-03-p01/left_1/90",
+          "kind": "quantity",
+          "text": "0.90 m",
+          "block_id": "left_1",
+          "start": 90,
+          "end": 96
+        },
+        {
+          "occurrence_id": "dev-col-03-p01/right_1/33",
+          "kind": "identifier",
+          "text": "SL-062/H",
+          "block_id": "right_1",
+          "start": 33,
+          "end": 41
+        }
+      ]
+    }
+  ]
+}

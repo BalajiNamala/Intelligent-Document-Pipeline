@@ -1,0 +1,63 @@
+{
+  "dataset_version": "dev-v1",
+  "seed": 48127,
+  "templates": [
+    {
+      "layout": "single_column_prose", "template": "service_notice",
+      "instances": [
+        {"id": "dev-pro-01", "issuer": "Vellumwick Reading Rooms", "place": "Copperleaf Room", "item": "reading lamps", "date": "2032-04-16", "code": "VW-041/A", "amount": "1.25 m", "time": "09:15"},
+        {"id": "dev-pro-02", "issuer": "Fernquay Map Library", "place": "Lantern Gallery", "item": "map cabinets", "date": "2032-06-23", "code": "FQ-038/B", "amount": "0.85 m", "time": "14:30"}
+      ]
+    },
+    {
+      "layout": "single_column_prose", "template": "handover_letter",
+      "instances": [
+        {"id": "dev-pro-03", "issuer": "Driftvale Workshop", "place": "Silverleaf Store", "item": "display stands", "date": "2033-01-12", "code": "DW-092/C", "amount": "2.40 m", "time": "16:45"},
+        {"id": "dev-pro-04", "issuer": "Thimblefen Studio", "place": "Eastwick Annex", "item": "drawing desks", "date": "2033-02-28", "code": "TS-106/D", "amount": "1.05 m", "time": "10:20"}
+      ]
+    },
+    {
+      "layout": "labeled_fields", "template": "intake_form",
+      "instances": [
+        {"id": "dev-fld-01", "issuer": "Brindlefen Sample Office", "place": "Wrenfold Bay", "item": "Silt vial", "date": "2032-05-09", "code": "BF-007/B", "amount": "0.75 kg", "offset": "-0.05 kg"},
+        {"id": "dev-fld-02", "issuer": "Mossquill Sample Office", "place": "Dapplemere Bay", "item": "Clay pouch", "date": "2032-08-14", "code": "MQ-035/D", "amount": "1.20 kg", "offset": "+0.02 kg"}
+      ]
+    },
+    {
+      "layout": "labeled_fields", "template": "release_slip",
+      "instances": [
+        {"id": "dev-fld-03", "issuer": "Kestrelfen Stores", "place": "West Rill Depot", "item": "Test weight", "date": "2033-03-07", "code": "KS-019/A", "amount": "3.05 kg", "offset": "-0.01 kg"},
+        {"id": "dev-fld-04", "issuer": "Loamspire Stores", "place": "Hemlock Quay", "item": "Copper spool", "date": "2033-05-21", "code": "LS-081/F", "amount": "2.10 kg", "offset": "+0.03 kg"}
+      ]
+    },
+    {
+      "layout": "multi_column_text", "template": "field_bulletin",
+      "instances": [
+        {"id": "dev-col-01", "issuer": "Larkspindle Field Circle", "place": "Rushglass Reach", "item": "reed markers", "date": "2032-03-18", "code": "LF-018/C", "amount": "2.50 m", "time": "08:40"},
+        {"id": "dev-col-02", "issuer": "Mallowford Field Circle", "place": "Dunpetal Reach", "item": "bank markers", "date": "2032-09-27", "code": "MF-067/J", "amount": "1.75 m", "time": "11:05"}
+      ]
+    },
+    {
+      "layout": "multi_column_text", "template": "workshop_digest",
+      "instances": [
+        {"id": "dev-col-03", "issuer": "Sedgewick Loom House", "place": "Flaxmere Hall", "item": "woven bands", "date": "2033-04-19", "code": "SL-062/H", "amount": "0.90 m", "time": "13:10"},
+        {"id": "dev-col-04", "issuer": "Quillhaven Print House", "place": "Elmglass Hall", "item": "printed strips", "date": "2033-07-06", "code": "QP-104/K", "amount": "1.35 m", "time": "15:25"}
+      ]
+    },
+    {
+      "layout": "tables_with_text", "template": "dispatch_register",
+      "instances": [
+        {"id": "dev-tab-01", "issuer": "Alderquill Parcel Works", "place": "Birchveil Landing", "date": "2032-07-24", "code": "AQ-024/R", "rows": [["BV-01/A", "Wax cord", "2", "0.45 kg"], ["BV-10/B", "Paper seals", "12", "0.05 kg"], ["BV-11/C", "Wood blocks", "3", "1.25 kg"]]},
+        {"id": "dev-tab-02", "issuer": "Wickerfirth Parcel Works", "place": "Brooklace Landing", "date": "2032-10-16", "code": "WF-016/V", "rows": [["BL-04/D", "Linen ties", "4", "0.35 kg"], ["BL-40/E", "Clay beads", "16", "0.18 kg"], ["BL-41/F", "Glass plugs", "5", "0.92 kg"]]}
+      ]
+    },
+    {
+      "layout": "tables_with_text", "template": "stock_count",
+      "instances": [
+        {"id": "dev-tab-03", "issuer": "Reedvault Supply Room", "place": "Thornlace Loft", "date": "2033-02-22", "code": "RV-022/Q", "rows": [["TL-05/G", "Brass rings", "8", "0.24 kg"], ["TL-50/H", "Felt pads", "21", "0.06 kg"], ["TL-51/J", "Oak spools", "6", "0.87 kg"]]},
+        {"id": "dev-tab-04", "issuer": "Fallowbraid Supply Room", "place": "Sparrowick Loft", "date": "2033-11-03", "code": "FB-003/T", "rows": [["SW-08/K", "Slate tiles", "9", "2.30 kg"], ["SW-80/L", "Cork stops", "14", "0.08 kg"], ["SW-81/M", "Iron clips", "11", "0.32 kg"]]}
+      ]
+    }
+  ],
+  "pilot_ids": ["dev-pro-01", "dev-fld-01", "dev-col-01", "dev-tab-01"]
+}

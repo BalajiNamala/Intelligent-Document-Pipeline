@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "split": "development",
+  "source_id": "dev-tab-01",
+  "layout_family": "tables_with_text",
+  "template_id": "dispatch_register",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-tab-01-p01",
+      "page_number": 1,
+      "text": "Alderquill Parcel Works\nDispatch register\nAQ-024/R  /  2032-07-24\nThe following parcels were set aside for Birchveil Landing. Mass is recorded per parcel before wrapping.\nParcel ID\tContents\tCount\tUnit mass\nBV-01/A\tWax cord\t2\t0.45 kg\nBV-10/B\tPaper seals\t12\t0.05 kg\nBV-11/C\tWood blocks\t3\t1.25 kg\nCount sealed parcels only. The unit mass excludes the outer crate and the return label.\ndev-tab-01-p01",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Alderquill Parcel Works"
+        },
+        {
+          "block_id": "title",
+          "text": "Dispatch register"
+        },
+        {
+          "block_id": "edition",
+          "text": "AQ-024/R  /  2032-07-24"
+        },
+        {
+          "block_id": "lead",
+          "text": "The following parcels were set aside for Birchveil Landing. Mass is recorded per parcel before wrapping."
+        },
+        {
+          "block_id": "table_header",
+          "text": "Parcel ID\tContents\tCount\tUnit mass",
+          "cells": [
+            "Parcel ID",
+            "Contents",
+            "Count",
+            "Unit mass"
+          ]
+        },
+        {
+          "block_id": "row_1",
+          "text": "BV-01/A\tWax cord\t2\t0.45 kg",
+          "cells": [
+            "BV-01/A",
+            "Wax cord",
+            "2",
+            "0.45 kg"
+          ]
+        },
+        {
+          "block_id": "row_2",
+          "text": "BV-10/B\tPaper seals\t12\t0.05 kg",
+          "cells": [
+            "BV-10/B",
+            "Paper seals",
+            "12",
+            "0.05 kg"
+          ]
+        },
+        {
+          "block_id": "row_3",
+          "text": "BV-11/C\tWood blocks\t3\t1.25 kg",
+          "cells": [
+            "BV-11/C",
+            "Wood blocks",
+            "3",
+            "1.25 kg"
+          ]
+        },
+        {
+          "block_id": "note",
+          "text": "Count sealed parcels only. The unit mass excludes the outer crate and the return label."
+        },
+        {
+          "block_id": "folio",
+          "text": "dev-tab-01-p01"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "kind": "identifier",
+          "text": "AQ-024/R"
+        },
+        {
+          "kind": "date",
+          "text": "2032-07-24"
+        },
+        {
+          "kind": "identifier",
+          "text": "BV-01/A"
+        },
+        {
+          "kind": "quantity",
+          "text": "0.45 kg"
+        },
+        {
+          "kind": "identifier",
+          "text": "BV-10/B"
+        },
+        {
+          "kind": "quantity",
+          "text": "0.05 kg"
+        },
+        {
+          "kind": "identifier",
+          "text": "BV-11/C"
+        },
+        {
+          "kind": "quantity",
+          "text": "1.25 kg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-pro-03",
+  "visible_document_id": "DW-092/C",
+  "layout_family": "single_column_prose",
+  "template_id": "handover_letter",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-pro-03-p01",
+      "page_number": 1,
+      "text": "Driftvale Workshop\nRoom handover\nDW-092/C  /  2033-01-12\nDear room steward,\nThe display stands have arrived at Silverleaf Store. We set them along the inside wall and left a clear passage of 2.40 m beside the door.\nThe receiving steward will call at 16:45. Please quote DW-092/C when you sign the copy kept with the room ledger.\nWith thanks, the dispatch team at Driftvale Workshop.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Driftvale Workshop"
+        },
+        {
+          "block_id": "title",
+          "text": "Room handover"
+        },
+        {
+          "block_id": "edition",
+          "text": "DW-092/C  /  2033-01-12"
+        },
+        {
+          "block_id": "salutation",
+          "text": "Dear room steward,"
+        },
+        {
+          "block_id": "delivery",
+          "text": "The display stands have arrived at Silverleaf Store. We set them along the inside wall and left a clear passage of 2.40 m beside the door."
+        },
+        {
+          "block_id": "collection",
+          "text": "The receiving steward will call at 16:45. Please quote DW-092/C when you sign the copy kept with the room ledger."
+        },
+        {
+          "block_id": "closing",
+          "text": "With thanks, the dispatch team at Driftvale Workshop."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-pro-03-p01/edition/0",
+          "kind": "identifier",
+          "text": "DW-092/C",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-pro-03-p01/edition/13",
+          "kind": "date",
+          "text": "2033-01-12",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-pro-03-p01/delivery/115",
+          "kind": "quantity",
+          "text": "2.40 m",
+          "block_id": "delivery",
+          "start": 115,
+          "end": 121
+        },
+        {
+          "occurrence_id": "dev-pro-03-p01/collection/35",
+          "kind": "time",
+          "text": "16:45",
+          "block_id": "collection",
+          "start": 35,
+          "end": 40
+        },
+        {
+          "occurrence_id": "dev-pro-03-p01/collection/55",
+          "kind": "identifier",
+          "text": "DW-092/C",
+          "block_id": "collection",
+          "start": 55,
+          "end": 63
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-col-04",
+  "visible_document_id": "QP-104/K",
+  "layout_family": "multi_column_text",
+  "template_id": "workshop_digest",
+  "instance": 2,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-col-04-p01",
+      "page_number": 1,
+      "text": "Quillhaven Print House\nWorkshop digest\nQP-104/K  /  2033-07-06\nThe open session at Elmglass Hall brought the cutting and finishing teams together for a short review.\nAt the bench\nThe team laid out the printed strips at 15:25. They kept one piece at its original length of 1.35 m for comparison.\nFrom the ledger\nThe signed sample is filed under QP-104/K. Its label follows the piece through trimming and the final inspection.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Quillhaven Print House"
+        },
+        {
+          "block_id": "title",
+          "text": "Workshop digest"
+        },
+        {
+          "block_id": "edition",
+          "text": "QP-104/K  /  2033-07-06"
+        },
+        {
+          "block_id": "lead",
+          "text": "The open session at Elmglass Hall brought the cutting and finishing teams together for a short review."
+        },
+        {
+          "block_id": "left_title",
+          "text": "At the bench"
+        },
+        {
+          "block_id": "left_1",
+          "text": "The team laid out the printed strips at 15:25. They kept one piece at its original length of 1.35 m for comparison."
+        },
+        {
+          "block_id": "right_title",
+          "text": "From the ledger"
+        },
+        {
+          "block_id": "right_1",
+          "text": "The signed sample is filed under QP-104/K. Its label follows the piece through trimming and the final inspection."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-col-04-p01/edition/0",
+          "kind": "identifier",
+          "text": "QP-104/K",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-col-04-p01/edition/13",
+          "kind": "date",
+          "text": "2033-07-06",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-col-04-p01/left_1/40",
+          "kind": "time",
+          "text": "15:25",
+          "block_id": "left_1",
+          "start": 40,
+          "end": 45
+        },
+        {
+          "occurrence_id": "dev-col-04-p01/left_1/93",
+          "kind": "quantity",
+          "text": "1.35 m",
+          "block_id": "left_1",
+          "start": 93,
+          "end": 99
+        },
+        {
+          "occurrence_id": "dev-col-04-p01/right_1/33",
+          "kind": "identifier",
+          "text": "QP-104/K",
+          "block_id": "right_1",
+          "start": 33,
+          "end": 41
+        }
+      ]
+    }
+  ]
+}

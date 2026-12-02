@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-tab-03",
+  "visible_document_id": "RV-022/Q",
+  "layout_family": "tables_with_text",
+  "template_id": "stock_count",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-tab-03-p01",
+      "page_number": 1,
+      "text": "Reedvault Supply Room\nShelf stock count\nRV-022/Q  /  2033-02-22\nThe stock below was counted at Thornlace Loft. Each item was weighed before it returned to the shelf.\nMaterial\tShelf tag\tUnit mass\tOn hand\nBrass rings\tTL-05/G\t0.24 kg\t8\nFelt pads\tTL-50/H\t0.06 kg\t21\nOak spools\tTL-51/J\t0.87 kg\t6\nThe shelf tag identifies the storage position. Quantities refer to individual pieces.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Reedvault Supply Room"
+        },
+        {
+          "block_id": "title",
+          "text": "Shelf stock count"
+        },
+        {
+          "block_id": "edition",
+          "text": "RV-022/Q  /  2033-02-22"
+        },
+        {
+          "block_id": "lead",
+          "text": "The stock below was counted at Thornlace Loft. Each item was weighed before it returned to the shelf."
+        },
+        {
+          "block_id": "table_header",
+          "text": "Material\tShelf tag\tUnit mass\tOn hand",
+          "cells": [
+            "Material",
+            "Shelf tag",
+            "Unit mass",
+            "On hand"
+          ]
+        },
+        {
+          "block_id": "row_1",
+          "text": "Brass rings\tTL-05/G\t0.24 kg\t8",
+          "cells": [
+            "Brass rings",
+            "TL-05/G",
+            "0.24 kg",
+            "8"
+          ]
+        },
+        {
+          "block_id": "row_2",
+          "text": "Felt pads\tTL-50/H\t0.06 kg\t21",
+          "cells": [
+            "Felt pads",
+            "TL-50/H",
+            "0.06 kg",
+            "21"
+          ]
+        },
+        {
+          "block_id": "row_3",
+          "text": "Oak spools\tTL-51/J\t0.87 kg\t6",
+          "cells": [
+            "Oak spools",
+            "TL-51/J",
+            "0.87 kg",
+            "6"
+          ]
+        },
+        {
+          "block_id": "note",
+          "text": "The shelf tag identifies the storage position. Quantities refer to individual pieces."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-tab-03-p01/edition/0",
+          "kind": "identifier",
+          "text": "RV-022/Q",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/edition/13",
+          "kind": "date",
+          "text": "2033-02-22",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_1/12",
+          "kind": "identifier",
+          "text": "TL-05/G",
+          "block_id": "row_1",
+          "start": 12,
+          "end": 19,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_1/20",
+          "kind": "quantity",
+          "text": "0.24 kg",
+          "block_id": "row_1",
+          "start": 20,
+          "end": 27,
+          "cell_index": 2
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_1/28",
+          "kind": "count",
+          "text": "8",
+          "block_id": "row_1",
+          "start": 28,
+          "end": 29,
+          "cell_index": 3
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_2/10",
+          "kind": "identifier",
+          "text": "TL-50/H",
+          "block_id": "row_2",
+          "start": 10,
+          "end": 17,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_2/18",
+          "kind": "quantity",
+          "text": "0.06 kg",
+          "block_id": "row_2",
+          "start": 18,
+          "end": 25,
+          "cell_index": 2
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_2/26",
+          "kind": "count",
+          "text": "21",
+          "block_id": "row_2",
+          "start": 26,
+          "end": 28,
+          "cell_index": 3
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_3/11",
+          "kind": "identifier",
+          "text": "TL-51/J",
+          "block_id": "row_3",
+          "start": 11,
+          "end": 18,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_3/19",
+          "kind": "quantity",
+          "text": "0.87 kg",
+          "block_id": "row_3",
+          "start": 19,
+          "end": 26,
+          "cell_index": 2
+        },
+        {
+          "occurrence_id": "dev-tab-03-p01/row_3/27",
+          "kind": "count",
+          "text": "6",
+          "block_id": "row_3",
+          "start": 27,
+          "end": 28,
+          "cell_index": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-fld-04",
+  "visible_document_id": "LS-081/F",
+  "layout_family": "labeled_fields",
+  "template_id": "release_slip",
+  "instance": 2,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-fld-04-p01",
+      "page_number": 1,
+      "text": "Loamspire Stores\nMaterial release slip\nLS-081/F  /  2033-05-21\nRelease identifier\tLS-081/F\nReceiving depot\tHemlock Quay\nReleased material\tCopper spool\nIssue mass\t2.10 kg\nScale correction\t+0.03 kg\nThe receiving clerk retains this slip. Copy the sign of the scale correction into the release ledger.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Loamspire Stores"
+        },
+        {
+          "block_id": "title",
+          "text": "Material release slip"
+        },
+        {
+          "block_id": "edition",
+          "text": "LS-081/F  /  2033-05-21"
+        },
+        {
+          "block_id": "field_1",
+          "text": "Release identifier\tLS-081/F",
+          "cells": [
+            "Release identifier",
+            "LS-081/F"
+          ]
+        },
+        {
+          "block_id": "field_2",
+          "text": "Receiving depot\tHemlock Quay",
+          "cells": [
+            "Receiving depot",
+            "Hemlock Quay"
+          ]
+        },
+        {
+          "block_id": "field_3",
+          "text": "Released material\tCopper spool",
+          "cells": [
+            "Released material",
+            "Copper spool"
+          ]
+        },
+        {
+          "block_id": "field_4",
+          "text": "Issue mass\t2.10 kg",
+          "cells": [
+            "Issue mass",
+            "2.10 kg"
+          ]
+        },
+        {
+          "block_id": "field_5",
+          "text": "Scale correction\t+0.03 kg",
+          "cells": [
+            "Scale correction",
+            "+0.03 kg"
+          ]
+        },
+        {
+          "block_id": "note",
+          "text": "The receiving clerk retains this slip. Copy the sign of the scale correction into the release ledger."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-fld-04-p01/edition/0",
+          "kind": "identifier",
+          "text": "LS-081/F",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-fld-04-p01/edition/13",
+          "kind": "date",
+          "text": "2033-05-21",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-fld-04-p01/field_1/19",
+          "kind": "identifier",
+          "text": "LS-081/F",
+          "block_id": "field_1",
+          "start": 19,
+          "end": 27,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-fld-04-p01/field_4/11",
+          "kind": "quantity",
+          "text": "2.10 kg",
+          "block_id": "field_4",
+          "start": 11,
+          "end": 18,
+          "cell_index": 1
+        },
+        {
+          "occurrence_id": "dev-fld-04-p01/field_5/17",
+          "kind": "quantity",
+          "text": "+0.03 kg",
+          "block_id": "field_5",
+          "start": 17,
+          "end": 25,
+          "cell_index": 1
+        }
+      ]
+    }
+  ]
+}

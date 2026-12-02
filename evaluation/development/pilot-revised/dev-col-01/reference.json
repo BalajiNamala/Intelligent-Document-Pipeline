@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "split": "development",
+  "source_id": "dev-col-01",
+  "visible_document_id": "LF-018/C",
+  "layout_family": "multi_column_text",
+  "template_id": "field_bulletin",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-col-01-p01",
+      "page_number": 1,
+      "text": "Larkspindle Field Circle\nNotes from the reach\nLF-018/C  /  2032-03-18\nMorning survey\nThe field party reached Rushglass Reach at 08:40. The first pair of reed markers stood beside the shallow channel, where the bank had dried overnight.\nThe measured gap between the markers was 2.50 m. A second observer repeated the measurement from the upstream edge and entered it on the field sheet.\nReturn visit\nUse reference LF-018/C for the return walk. The route starts at the eastern gate and follows the raised path to the bend.\nLeave the lower markers in place. Compare their shadows with the pencil sketch before moving the upper pair. The two groups are easy to confuse in flat light.\nPage 1 of 1",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Larkspindle Field Circle"
+        },
+        {
+          "block_id": "title",
+          "text": "Notes from the reach"
+        },
+        {
+          "block_id": "edition",
+          "text": "LF-018/C  /  2032-03-18"
+        },
+        {
+          "block_id": "left_title",
+          "text": "Morning survey"
+        },
+        {
+          "block_id": "left_1",
+          "text": "The field party reached Rushglass Reach at 08:40. The first pair of reed markers stood beside the shallow channel, where the bank had dried overnight."
+        },
+        {
+          "block_id": "left_2",
+          "text": "The measured gap between the markers was 2.50 m. A second observer repeated the measurement from the upstream edge and entered it on the field sheet."
+        },
+        {
+          "block_id": "right_title",
+          "text": "Return visit"
+        },
+        {
+          "block_id": "right_1",
+          "text": "Use reference LF-018/C for the return walk. The route starts at the eastern gate and follows the raised path to the bend."
+        },
+        {
+          "block_id": "right_2",
+          "text": "Leave the lower markers in place. Compare their shadows with the pencil sketch before moving the upper pair. The two groups are easy to confuse in flat light."
+        },
+        {
+          "block_id": "folio",
+          "text": "Page 1 of 1"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "occurrence_id": "dev-col-01-p01/edition/0",
+          "kind": "identifier",
+          "text": "LF-018/C",
+          "block_id": "edition",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "occurrence_id": "dev-col-01-p01/edition/13",
+          "kind": "date",
+          "text": "2032-03-18",
+          "block_id": "edition",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "occurrence_id": "dev-col-01-p01/left_1/43",
+          "kind": "time",
+          "text": "08:40",
+          "block_id": "left_1",
+          "start": 43,
+          "end": 48
+        },
+        {
+          "occurrence_id": "dev-col-01-p01/left_2/41",
+          "kind": "quantity",
+          "text": "2.50 m",
+          "block_id": "left_2",
+          "start": 41,
+          "end": 47
+        },
+        {
+          "occurrence_id": "dev-col-01-p01/right_1/14",
+          "kind": "identifier",
+          "text": "LF-018/C",
+          "block_id": "right_1",
+          "start": 14,
+          "end": 22
+        }
+      ]
+    }
+  ]
+}

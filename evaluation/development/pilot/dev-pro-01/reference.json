@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "split": "development",
+  "source_id": "dev-pro-01",
+  "layout_family": "single_column_prose",
+  "template_id": "service_notice",
+  "instance": 1,
+  "review_status": "pending_manual_review",
+  "pages": [
+    {
+      "page_id": "dev-pro-01-p01",
+      "page_number": 1,
+      "text": "Vellumwick Reading Rooms\nTemporary room closure\nVW-041/A  /  2032-04-16\nThe Copperleaf Room will close at 09:15 on 2032-04-16 while the stewards move the reading lamps. Items already set aside for collection will remain available at the front counter.\nThe side passage must retain a clearance of 1.25 m. Please keep bags, folding chairs and book boxes inside the marked storage area. The passage is the only route to the copy desk during the move.\nVisitors collecting a reserved item should give the counter steward reference VW-041/A. The reference covers this closure only. Reservations for the other rooms keep their original collection dates.\ndev-pro-01-p01",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Vellumwick Reading Rooms"
+        },
+        {
+          "block_id": "title",
+          "text": "Temporary room closure"
+        },
+        {
+          "block_id": "edition",
+          "text": "VW-041/A  /  2032-04-16"
+        },
+        {
+          "block_id": "notice",
+          "text": "The Copperleaf Room will close at 09:15 on 2032-04-16 while the stewards move the reading lamps. Items already set aside for collection will remain available at the front counter."
+        },
+        {
+          "block_id": "access",
+          "text": "The side passage must retain a clearance of 1.25 m. Please keep bags, folding chairs and book boxes inside the marked storage area. The passage is the only route to the copy desk during the move."
+        },
+        {
+          "block_id": "collection",
+          "text": "Visitors collecting a reserved item should give the counter steward reference VW-041/A. The reference covers this closure only. Reservations for the other rooms keep their original collection dates."
+        },
+        {
+          "block_id": "folio",
+          "text": "dev-pro-01-p01"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "kind": "identifier",
+          "text": "VW-041/A"
+        },
+        {
+          "kind": "date",
+          "text": "2032-04-16"
+        },
+        {
+          "kind": "quantity",
+          "text": "1.25 m"
+        },
+        {
+          "kind": "time",
+          "text": "09:15"
+        }
+      ]
+    },
+    {
+      "page_id": "dev-pro-01-p02",
+      "page_number": 2,
+      "text": "Vellumwick Reading Rooms\nReopening instructions\nVW-041/A  /  2032-04-16\nBefore unlocking the Copperleaf Room, walk from the door to the copy desk and measure the clear passage again. Record the narrowest point beside the original 1.25 m clearance entry.\nInspect the reading lamps for loose fittings. If a fitting shifts, leave the room closed and attach a note to record VW-041/A. Write the item location in full so the evening steward can find it.\nOnce the passage and fittings have been checked, return the key to the front counter. The counter steward will enter the actual opening time in the room ledger and remove the closure notice.\ndev-pro-01-p02",
+      "blocks": [
+        {
+          "block_id": "issuer",
+          "text": "Vellumwick Reading Rooms"
+        },
+        {
+          "block_id": "title",
+          "text": "Reopening instructions"
+        },
+        {
+          "block_id": "edition",
+          "text": "VW-041/A  /  2032-04-16"
+        },
+        {
+          "block_id": "check",
+          "text": "Before unlocking the Copperleaf Room, walk from the door to the copy desk and measure the clear passage again. Record the narrowest point beside the original 1.25 m clearance entry."
+        },
+        {
+          "block_id": "record",
+          "text": "Inspect the reading lamps for loose fittings. If a fitting shifts, leave the room closed and attach a note to record VW-041/A. Write the item location in full so the evening steward can find it."
+        },
+        {
+          "block_id": "finish",
+          "text": "Once the passage and fittings have been checked, return the key to the front counter. The counter steward will enter the actual opening time in the room ledger and remove the closure notice."
+        },
+        {
+          "block_id": "folio",
+          "text": "dev-pro-01-p02"
+        }
+      ],
+      "sensitive_tokens": [
+        {
+          "kind": "identifier",
+          "text": "VW-041/A"
+        },
+        {
+          "kind": "date",
+          "text": "2032-04-16"
+        },
+        {
+          "kind": "quantity",
+          "text": "1.25 m"
+        }
+      ]
+    }
+  ]
+}
