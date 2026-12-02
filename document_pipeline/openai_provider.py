@@ -27,6 +27,8 @@ class OpenAIProvider:
     model: str = DEFAULT_MODEL
     timeout_s: float = 60
     max_output_tokens: int = 2500
+    instructions: str = INSTRUCTIONS
+    schema_name: str = "document_fields"
 
     def __call__(self, pages: dict[int, str], schema: dict) -> ProviderResponse:
         key = os.environ.get("OPENAI_API_KEY", "").strip()
@@ -34,10 +36,10 @@ class OpenAIProvider:
             return ProviderResponse(model=self.model, error="missing_openai_api_key")
         payload = {
             "model": self.model,
-            "instructions": INSTRUCTIONS,
+            "instructions": self.instructions,
             "input": json.dumps([{"page": number, "text": raw} for number, raw in sorted(pages.items())],
                                 ensure_ascii=False),
-            "text": {"format": {"type": "json_schema", "name": "document_fields", "strict": True, "schema": schema}},
+            "text": {"format": {"type": "json_schema", "name": self.schema_name, "strict": True, "schema": schema}},
             "max_output_tokens": self.max_output_tokens,
             "store": False,
         }

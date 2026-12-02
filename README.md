@@ -114,6 +114,28 @@ Set `OPENAI_API_KEY` in the current shell. The commands below make billed reques
 
 The evaluation prints per-field outcomes, available token usage and latency, accepted-field precision, and coverage of fields expected to have a value. Set `OPENAI_MODEL` or pass `--model` to select another Responses model that supports strict structured outputs. The local tests use fake providers and mocked HTTP responses, so they require no key.
 
+## Document summarization
+
+Summarization is a separate optional call over `DocumentResult`. The OpenAI adapter uses the same `OPENAI_API_KEY` setup as structured extraction. Its default model is GPT-6 Luna. A call with usable input sends the available extracted text in one request.
+
+```python
+from document_pipeline import process_document
+from document_pipeline.summarization import summarize_document
+
+summary = summarize_document(process_document("incoming/letter.pdf"))
+if summary.source_incomplete:
+    print("Summary is based on incomplete source text.", summary.incomplete_pages)
+print(summary.status, summary.reason)
+for heading, excerpts in (("Overview", summary.overview), ("Key points", summary.key_points)):
+    print(heading)
+    for excerpt in excerpts:
+        print(f"Page {excerpt.page_number}: {excerpt.text}")
+```
+
+There are up to two overview excerpts and five key points. Each excerpt must match complete lines at a unique location on its stated page. The result includes half-open character offsets into that page's `raw_text`. The summary uses source wording and the verifier rejects invented text and clipped lines. It can still miss important context, especially across line breaks, and it inherits OCR errors from the source text.
+
+The summarizer can use available text from a partial page. It skips failed and textless pages and reports them in `incomplete_pages`. A summary based on incomplete source has `source_incomplete=True`. If any excerpts pass validation, its status is `partial`. The result also records rejected excerpt counts, token usage and latency when available. Empty sources and inputs above the demo's 24,000-character text limit return without making a provider call. To change the model, pass `OpenAIProvider(model="your-model")` as the second argument. Local tests use a fake provider or mocked HTTP.
+
 ## Development evaluation
 
 The [evaluation runner](evaluation/run_baseline.py) joins application results to the manifest **after extraction**. Its default evaluation covers 50 files and 54 expected page renditions. PNG and scanned PDF measurements refer to the same 18 underlying page images. Each run publishes into a fresh directory.
