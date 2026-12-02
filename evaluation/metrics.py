@@ -1,4 +1,4 @@
-"""Development scoring only. Extraction has no dependency on this package."""
+"""Transcription scoring. Extraction has no dependency on this package."""
 
 from collections import Counter
 from difflib import SequenceMatcher
@@ -54,12 +54,44 @@ def matched_occurrences(page, expected, actual):
     return hits
 
 
-def literal_counts(actual, expected):
+def literal_candidates(actual, expected):
     if not expected:
-        return Counter()
+        return []
     values = "|".join(re.escape(v) for v in sorted(expected, key=lambda v: (-len(v), v)))
     pattern = rf"(?<!{BEFORE_LITERAL})(?:{values})(?!{AFTER_LITERAL})"
-    return expected & Counter(re.findall(pattern, actual))
+    return re.findall(pattern, actual)
+
+
+def literal_counts(actual, expected):
+    return expected & Counter(literal_candidates(actual, expected))
+
+
+def reference_literal_sequence(page):
+    blocks = {b["block_id"]: (i, b["text"]) for i, b in enumerate(page["blocks"])}
+    occurrences = []
+    for token in page["sensitive_tokens"]:
+        block_index, text = blocks[token["block_id"]]
+        start, end = token["start"], token["end"]
+        literal = normalize_for_ocr(token["text"])
+        if not (0 <= start < end <= len(text)) or text[start:end] != token["text"] or not literal:
+            raise ValueError(f"Invalid reference span: {token['occurrence_id']}")
+        occurrences.append((block_index, start, -end, literal))
+    return [literal for _, _, _, literal in sorted(occurrences)]
+
+
+def longest_common_subsequence_length(left, right):
+    if len(left) < len(right):
+        left, right = right, left
+    previous = [0] * (len(right) + 1)
+    for value in left:
+        current = [0]
+        for j, candidate in enumerate(right, 1):
+            if value == candidate:
+                current.append(previous[j-1] + 1)
+            else:
+                current.append(max(previous[j], current[-1]))
+        previous = current
+    return previous[-1]
 
 
 def score_page(reference, result):
@@ -70,6 +102,9 @@ def score_page(reference, result):
     output_words = actual.split()
     expected_words, actual_words = Counter(words), Counter(output_words)
     literals = Counter(normalize_for_ocr(t["text"]) for t in reference["sensitive_tokens"]) if reference else Counter()
+    candidates = literal_candidates(actual, literals)
+    reference_order = reference_literal_sequence(reference) if literals else []
+    whole_matches = longest_common_subsequence_length(reference_order, candidates)
     hits = matched_occurrences(reference, expected, actual) if reference and actual else []
     return {
         "normalized_reference": expected, "normalized_output": actual, "status": status,
@@ -82,8 +117,10 @@ def score_page(reference, result):
         "words_matched": sum((expected_words & actual_words).values()),
         "words_missing": sum((expected_words - actual_words).values()),
         "words_extra": sum((actual_words - expected_words).values()),
-        "literal_counts": dict(literal_counts(actual, literals)),
+        "literal_counts": dict(literals & Counter(candidates)),
         "sensitive_expected": len(reference["sensitive_tokens"]) if reference else 0,
+        "whole_value_ordered_matched": whole_matches,
+        "whole_value_ordered_recall": ratio(whole_matches, len(reference_order)),
         "matched_occurrences": hits, "latency_s": result.latency_s if result else None,
     }
 
@@ -95,14 +132,15 @@ def ratio(n, d):
 def quality(rows):
     totals = {key: sum(row[key] for row in rows) for key in
               ("expected", "returned", "char_edits", "word_edits", "reference_chars", "reference_words",
-               "sensitive_expected", "words_matched", "words_missing", "words_extra")}
+               "sensitive_expected", "words_matched", "words_missing", "words_extra", "whole_value_ordered_matched")}
     hits = sum(len(row["matched_occurrences"]) for row in rows)
     exact = sum(sum(row["literal_counts"].values()) for row in rows)
     return dict(totals, cer=ratio(totals["char_edits"], totals["reference_chars"]),
                 wer=ratio(totals["word_edits"], totals["reference_words"]), sensitive_matched=hits,
                 sensitive_recall=ratio(hits, totals["sensitive_expected"]),
                 word_coverage=ratio(totals["words_matched"], totals["reference_words"]),
-                exact_literals_matched=exact, exact_literal_recall=ratio(exact, totals["sensitive_expected"]))
+                exact_literals_matched=exact, exact_literal_recall=ratio(exact, totals["sensitive_expected"]),
+                whole_value_ordered_recall=ratio(totals["whole_value_ordered_matched"], totals["sensitive_expected"]))
 
 
 def summarize(rows):

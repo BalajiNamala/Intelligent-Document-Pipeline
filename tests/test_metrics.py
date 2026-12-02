@@ -1,8 +1,9 @@
 from collections import Counter
+from itertools import product
 import unittest
 
 from document_pipeline.results import PageResult
-from evaluation.metrics import edit_distance, literal_counts, score_page, summarize
+from evaluation.metrics import edit_distance, literal_counts, longest_common_subsequence_length, score_page, summarize
 
 
 def reference(text, literal):
@@ -10,6 +11,13 @@ def reference(text, literal):
     return {"text": text, "blocks": [{"block_id": "b", "text": text}],
             "sensitive_tokens": [{"block_id": "b", "start": pos, "end": pos + len(literal),
                                   "text": literal, "occurrence_id": str(pos)} for pos in positions]}
+
+
+def annotated_lines(*lines):
+    blocks = [{"block_id": str(i), "text": text} for i, text in enumerate(lines)]
+    return {"text": "\n".join(lines), "blocks": blocks,
+            "sensitive_tokens": [{"block_id": b["block_id"], "start": 0, "end": len(b["text"]),
+                                  "text": b["text"], "occurrence_id": b["block_id"]} for b in blocks]}
 
 
 class MetricTests(unittest.TestCase):
@@ -56,3 +64,53 @@ class MetricTests(unittest.TestCase):
         self.assertEqual(blank["char_edits"], 1)
         self.assertIsNone(summarize([blank])["cer"])
         self.assertEqual(edit_distance("kitten", "sitting"), 3)
+
+    def test_whole_value_alignment_and_repeated_candidates(self):
+        cases = [
+            (("10", "20", "30"), "20 10 30", 2, 3, 1),
+            (("1.01", "1.02"), "1.02 1.03", 1, 1, 0),
+            (("10", "20", "10"), "10 10 20 10", 3, 3, None),
+            (("10", "20", "10"), "10 20", 2, 2, None),
+            (("2",), "12 -2 +2 −2 2.5 A-2 /2 2/A", 0, 0, None),
+            (("10", "10 kg"), "10\tkg.", 1, 1, None),
+        ]
+        for values, output, ordered, exact, legacy in cases:
+            with self.subTest(reference=values, output=output):
+                row = score_page(annotated_lines(*values), PageResult(1, output, status="ok"))
+                self.assertEqual(row["whole_value_ordered_matched"], ordered)
+                self.assertEqual(row["whole_value_ordered_recall"], ordered / len(values))
+                self.assertEqual(sum(row["literal_counts"].values()), exact)
+                if legacy is not None:
+                    self.assertEqual(len(row["matched_occurrences"]), legacy)
+
+    def test_reference_order_uses_block_sequence_and_offsets(self):
+        ref = annotated_lines("10 20", "30")
+        ref["sensitive_tokens"][0].update(text="20", start=3, end=5)
+        ref["sensitive_tokens"].extend([dict(ref["sensitive_tokens"][0], text="10", start=0, end=2,
+                                             occurrence_id="first")])
+        self.assertEqual(score_page(ref, PageResult(1, "10 20 30", status="ok"))["whole_value_ordered_matched"], 3)
+        ref["sensitive_tokens"][0]["end"] = 4
+        with self.assertRaisesRegex(ValueError, "Invalid reference span"):
+            score_page(ref, PageResult(1, "10 20 30", status="ok"))
+
+    def test_whole_value_aggregation_preserves_page_boundaries_and_failures(self):
+        ref = annotated_lines("10", "20")
+        pages = [
+            score_page(ref, PageResult(1, "20 10 20", "tesseract", "ok")),
+            score_page(ref, None),
+            score_page(ref, PageResult(3, "10 20", "tesseract", "failed")),
+            score_page(annotated_lines(), PageResult(4, "10 20", "tesseract", "ok")),
+        ]
+        result = summarize(pages)
+        self.assertEqual([p["whole_value_ordered_matched"] for p in pages], [2, 0, 0, 0])
+        self.assertIsNone(pages[3]["whole_value_ordered_recall"])
+        self.assertIsNone(summarize([pages[3]])["whole_value_ordered_recall"])
+        self.assertEqual(result["whole_value_ordered_matched"], 2)
+        self.assertEqual(result["whole_value_ordered_recall"], 2 / 6)
+        self.assertEqual(result["completed_ocr"]["whole_value_ordered_recall"], 1)
+
+    def test_whole_value_matches_never_exceed_exact_literal_counts(self):
+        sequences = [seq for size in range(5) for seq in product(("10", "20"), repeat=size)]
+        for ref, observed in product(sequences, repeat=2):
+            exact = sum(literal_counts(" ".join(observed), Counter(ref)).values())
+            self.assertLessEqual(longest_common_subsequence_length(ref, observed), exact, (ref, observed))
