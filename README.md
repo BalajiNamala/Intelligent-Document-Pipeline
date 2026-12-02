@@ -28,6 +28,26 @@ for page in document.pages:
     print(page.page_number, page.method, page.status, repr(page.raw_text))
 ```
 
+## Streamlit demo
+
+From the repository root, use the project's Python 3.11 environment to install the optional UI dependencies and launch the app. For OCR, install Tesseract with English language data as described above.
+
+```powershell
+.\.venv\Scripts\python -m pip install -r requirements-ui.txt
+.\.venv\Scripts\python -m streamlit run streamlit_app.py --server.address 127.0.0.1
+```
+
+On Linux and macOS, replace `.\.venv\Scripts\python` with `.venv/bin/python`. Open [the local app](http://localhost:8501).
+
+1. Upload a PDF, PNG or JPEG up to 25 MB and select **Process document**. For a quick local demo, use `evaluation/development/full/dev-pro-01/native.pdf`.
+2. Browse the **Pages** tab for raw text, page status, method and latency. Expand **Classification details** for the decision and page evidence. The optional OCR footer correction exposes a separate reading-order view.
+3. For the optional API features, set `OPENAI_API_KEY` in the environment before launch. **Extract fields** and **Generate summary** each explicitly send extracted page text to OpenAI. Use an authorized document for those actions. The fields tab supports automatic schema selection and manual selection of invoice or business correspondence. The summary tab shows verified excerpts and flags incomplete source text.
+4. Select **Download results JSON** to export the page records, classification, and any structured or summary results you have run. The export includes available usage and timing and may contain sensitive document text.
+
+The source coverage message applies across the result tabs. The JSON export includes the same message and page lists under `source_coverage`. A page with no recovered text may be blank or unreadable. Partial extraction and explicit processing failures are reported separately. The existing extraction and summarization rules still decide which pages each action can use. An interrupted OpenAI response is reported as a provider error, and you can still inspect and download the local results.
+
+The demo keeps results for one active upload in the browser session. Uploading a different file or changing the footer option clears the current results. Changing the schema clears structured fields from the view and export. Select **Extract fields** to run the new schema. The optional API features use `gpt-6-luna` by default. Set `OPENAI_MODEL` to override it with a supported model.
+
 ## Optional footer correction and spatial data
 
 Set `footer_correction=True` in `process_document` or pass `--footer-correction` on either CLI. OCR pages then get a `spatial` object from the same Tesseract invocation as `raw_text`. The default OCR mode is PSM 3. Native PDF text continues to use the native reader.

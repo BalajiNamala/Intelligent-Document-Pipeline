@@ -1,6 +1,7 @@
 """Opt-in OpenAI Responses API adapter using the Python standard library."""
 
 from dataclasses import dataclass
+from http.client import IncompleteRead
 import json
 import os
 from urllib.error import HTTPError, URLError
@@ -54,6 +55,8 @@ class OpenAIProvider:
             status = exc.code
             exc.close()
             return ProviderResponse(model=self.model, error=f"openai_http_{status}")
+        except IncompleteRead:
+            return ProviderResponse(model=self.model, error="openai_response_interrupted")
         except (URLError, OSError):
             return ProviderResponse(model=self.model, error="openai_connection_failed")
         except (ValueError, UnicodeError):
