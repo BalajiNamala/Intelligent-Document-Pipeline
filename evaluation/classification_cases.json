@@ -1,0 +1,100 @@
+[
+  {
+    "id": "c01",
+    "case": "supported",
+    "label": "invoice",
+    "reason": "supported_match",
+    "text": "TAX INVOICE\nNorthbell Supply\nBill to: Example Workshop\nStudio materials   42.00\nAmount Due: 42.00"
+  },
+  {
+    "id": "c02",
+    "case": "supported",
+    "label": "invoice",
+    "reason": "supported_match",
+    "text": "Harbor Lantern Services\nInvoice no. HL-382\nAnnual equipment inspection\nPayment terms: net 30 days"
+  },
+  {
+    "id": "c03",
+    "case": "supported",
+    "label": "invoice",
+    "reason": "supported_match",
+    "text": "Oak Meter Company\nInvoice # 78416\nCalibration services\nPaid previously: 100.00\nBalance due: 20.00"
+  },
+  {
+    "id": "c04",
+    "case": "supported",
+    "label": "invoice",
+    "reason": "supported_match",
+    "text": "Invoice\nAster Quartz Repairs\nParts and labor\nTotal Due 175.25"
+  },
+  {
+    "id": "c05",
+    "case": "supported",
+    "label": "business_correspondence",
+    "reason": "supported_match",
+    "text": "Dear Ms. Reyes,\nWe can move the site visit to Tuesday.\nPlease let us know if that works for your team.\nSincerely,\nMorgan Vale"
+  },
+  {
+    "id": "c06",
+    "case": "supported",
+    "label": "business_correspondence",
+    "reason": "supported_match",
+    "text": "Rookery Office\nSubject: Receipt of your invoice\nWe received the invoice and forwarded it for review.\nKind regards,\nAvery Quinn"
+  },
+  {
+    "id": "c07",
+    "case": "supported",
+    "label": "business_correspondence",
+    "reason": "supported_match",
+    "text": "To whom it may concern:\nThe permit has been received.\nYours faithfully,\nBriar Park Office"
+  },
+  {
+    "id": "c08",
+    "case": "supported",
+    "label": "business_correspondence",
+    "reason": "supported_match",
+    "text": "Re: Change to loading hours\nThe works gate will close at 16:00 this week.\nBest regards,\nRowan Cole"
+  },
+  {
+    "id": "c09",
+    "case": "unsupported",
+    "label": "unknown",
+    "reason": "no_supported_match",
+    "text": "PURCHASE ORDER\nOrder W-31\nBill to: West Annex\nPayment terms: net 30\nDelivery bay: 4"
+  },
+  {
+    "id": "c10",
+    "case": "unsupported",
+    "label": "unknown",
+    "reason": "no_supported_match",
+    "text": "Valve Calibration Guide\nSubject: Pressure settings\nSet the reference gauge to 0.50 bar.\nRecord the reading in the maintenance log."
+  },
+  {
+    "id": "c11",
+    "case": "unsupported",
+    "label": "unknown",
+    "reason": "no_supported_match",
+    "text": "ACCOUNT STATEMENT\nPeriod ending 30 June\nAmount Due: 84.38\nBalance due: 84.38\nKeep this statement for your records."
+  },
+  {
+    "id": "c12",
+    "case": "ambiguous",
+    "label": "unknown",
+    "reason": "ambiguous",
+    "text": "Invoice # RP-803\nAmount Due: 54.20\nDear Site Manager,\nWe can discuss the deadline at our next meeting.\nKind regards,\nSage Orr"
+  },
+  {
+    "id": "c13",
+    "case": "ambiguous",
+    "label": "unknown",
+    "reason": "ambiguous",
+    "text": "Dear Mr. Ellis,\nSubject: Attached payment notice\nInvoice number QP-81\nBill to: Lake Office\nPayment terms: net 15\nSincerely,\nKris Hale"
+  },
+  {
+    "id": "c14",
+    "case": "empty",
+    "label": "unknown",
+    "reason": "insufficient_text",
+    "text": ""
+  }
+]

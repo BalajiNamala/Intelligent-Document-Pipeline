@@ -1,0 +1,25 @@
+{
+  "minimum_margin": 2,
+  "categories": {
+    "invoice": {
+      "minimum_score": 4,
+      "required_groups": ["identity", "billing"],
+      "cues": [
+        {"id": "invoice_heading", "group": "identity", "weight": 2, "pattern": "^[ \\t]*(?:tax[ \\t]+)?invoice[ \\t]*\\r?$"},
+        {"id": "invoice_number", "group": "identity", "weight": 2, "pattern": "^[ \\t]*invoice(?:[ \\t]+(?:number|no\\.?|id)|[ \\t]*#)[ \\t]*[:#]?[ \\t]*[A-Z0-9][A-Z0-9/-]*\\b"},
+        {"id": "amount_due", "group": "billing", "weight": 2, "pattern": "^[ \\t]*(?:amount|balance|total)[ \\t]+due\\b"},
+        {"id": "bill_to", "group": "billing", "weight": 2, "pattern": "^[ \\t]*bill[ \\t]+to[ \\t]*:"},
+        {"id": "payment_terms", "group": "billing", "weight": 2, "pattern": "^[ \\t]*payment[ \\t]+terms[ \\t]*:"}
+      ]
+    },
+    "business_correspondence": {
+      "minimum_score": 4,
+      "required_groups": ["opening", "closing"],
+      "cues": [
+        {"id": "salutation", "group": "opening", "weight": 2, "pattern": "^[ \\t]*(?:dear[ \\t]+[^\\r\\n]+|to whom it may concern[:,]?)[ \\t]*\\r?$"},
+        {"id": "subject", "group": "opening", "weight": 2, "pattern": "^[ \\t]*(?:subject|re)[ \\t]*:[ \\t]*[^ \\t\\r\\n][^\\r\\n]*"},
+        {"id": "sign_off", "group": "closing", "weight": 2, "pattern": "^[ \\t]*(?:sincerely|(?:kind|best)[ \\t]+regards|yours[ \\t]+(?:faithfully|sincerely))[ \\t]*,?[ \\t]*\\r?$"}
+      ]
+    }
+  }
+}

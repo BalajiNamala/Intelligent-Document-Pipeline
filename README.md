@@ -44,6 +44,35 @@ Set `footer_correction=True` in `process_document` or pass `--footer-correction`
 - A page with native text and detected image objects returns the native text and a `partial` status. The image may contain a logo or a scanned table. Region recognition, reading-order reconstruction and validation of existing hidden text layers are future work. Image-object inspection uses PDFium's object traversal and nesting limit. Text extraction success alone cannot establish semantic completeness.
 - A native extraction exception is retained as a warning during OCR fallback. Page errors retain their page number and processing continues. Empty OCR output has status `empty_text`. Blank-looking pages can also contain unrecognized text. Missing files, unsupported extensions, empty files, zero-page documents and processing failures have explicit document outcomes.
 
+## Document classification
+
+Classification is a separate call over an existing extraction result. The default categories are `invoice`, `business_correspondence`, and `unknown`.
+
+```python
+from document_pipeline import process_document
+from document_pipeline.classification import classify_document, load_rules
+
+document = process_document("incoming/letter.pdf")
+result = classify_document(document)
+print(result.label, result.reason)
+for evidence in result.evidence:
+    print(evidence.label, evidence.page_number, evidence.cue_id, repr(evidence.text))
+
+# Supply a different rule set when needed.
+# result = classify_document(document, load_rules("custom-rules.json"))
+```
+
+The [default rules](document_pipeline/classification_rules.json) use case-insensitive regular expressions, cue weights and required evidence groups. A cue scores at most once per document. A category qualifies after meeting its score threshold and required groups. If two qualifying categories fall within the configured score margin, the classifier returns `unknown` with reason `ambiguous`. Other abstention reasons are `insufficient_text` when no complete page has usable text and `no_supported_match` when no category qualifies. Scores describe matched evidence and are uncalibrated. Evidence includes the category, cue ID, one-based page number, exact snippet, and half-open Python character offsets into that page's `raw_text`.
+
+The classifier uses raw text from pages with status `ok`. A document with other failed or partial pages may still be classified from its complete pages. Rules depend on recognizable English phrases. OCR errors, unusual invoice layouts, or informal correspondence can cause abstention. Rules never read file paths or evaluation labels.
+
+The [synthetic classification cases](evaluation/classification_cases.json) cover supported categories, unsupported lookalikes, ambiguous documents, and empty input. The default command evaluates authored text. The OCR command renders temporary PNGs from those same cases and classifies their extraction results. The runner reports per-class precision and recall, accepted coverage on supported cases, false accepts on unsupported cases, and extraction issues. These fixtures exercise expected behavior and provide no estimate of accuracy on unseen document families.
+
+```powershell
+.\.venv\Scripts\python -B -m evaluation.run_classification
+.\.venv\Scripts\python -B -m evaluation.run_classification --ocr
+```
+
 ## Development evaluation
 
 The [evaluation runner](evaluation/run_baseline.py) joins application results to the manifest **after extraction**. Its default evaluation covers 50 files and 54 expected page renditions. PNG and scanned PDF measurements refer to the same 18 underlying page images. Each run publishes into a fresh directory.
