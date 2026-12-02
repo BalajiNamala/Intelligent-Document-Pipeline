@@ -1,0 +1,11 @@
+{
+  "id": "business_correspondence",
+  "version": 2,
+  "fields": [
+    {"name": "sender", "type": "text", "required": true, "description": "Sender named after From or in the first nonblank line after the sign-off.", "prefix": "(?:from[ \\t]*:[ \\t]*|(?:sincerely|(?:kind|best)[ \\t]+regards|yours[ \\t]+(?:faithfully|sincerely))[ \\t]*,?[ \\t]*(?:\\r?\\n[ \\t]*)+)"},
+    {"name": "recipient", "type": "text", "required": true, "description": "Recipient named after To or in the salutation. Exclude the greeting itself.", "prefix": "(?:to[ \\t]*:[ \\t]*|dear[ \\t]+)"},
+    {"name": "date", "type": "date", "required": false, "description": "The correspondence date in a Date field.", "prefix": "date[ \\t]*:[ \\t]*"},
+    {"name": "subject", "type": "text", "required": false, "description": "The printed subject or Re line. Do not infer a subject from the body.", "prefix": "(?:subject|re)[ \\t]*:[ \\t]*"},
+    {"name": "reference_number", "type": "text", "required": false, "description": "The explicitly printed correspondence reference.", "prefix": "(?:reference|ref\\.?)(?:[ \\t]+(?:number|no\\.?))?[ \\t]*:[ \\t]*"}
+  ]
+}

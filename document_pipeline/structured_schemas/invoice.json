@@ -1,0 +1,11 @@
+{
+  "id": "invoice",
+  "version": 2,
+  "fields": [
+    {"name": "invoice_number", "type": "text", "required": true, "description": "The invoice identifier. Preserve leading zeroes and punctuation.", "prefix": "invoice(?:[ \\t]+(?:number|no\\.?|id)|[ \\t]*#)[ \\t]*[:#]?[ \\t]*"},
+    {"name": "supplier", "type": "text", "required": true, "description": "The seller named in a Supplier, Seller, Vendor, or From field.", "prefix": "(?:supplier|seller|vendor|from)[ \\t]*:[ \\t]*"},
+    {"name": "invoice_date", "type": "date", "required": false, "description": "The invoice issue date, distinct from the payment due date.", "prefix": "(?:invoice date|issue date|date)[ \\t]*:[ \\t]*"},
+    {"name": "invoice_total", "type": "decimal", "required": true, "conflict_check": true, "description": "The final invoice total as a printed amount. Exclude the currency notation, subtotal, tax, or balance due.", "prefix": "(?:grand total|invoice total|total)\\b[ \\t]*:?[ \\t]*(?:(?:[A-Z]{3}|[$€£])[ \\t]*)?", "suffix": "[ \\t]*(?:[A-Z]{3})?[ \\t]*"},
+    {"name": "currency", "type": "currency", "required": false, "description": "Explicit three-letter currency code. A currency symbol alone is insufficient.", "prefix": "currency[ \\t]*:[ \\t]*"}
+  ]
+}

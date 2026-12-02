@@ -1,0 +1,50 @@
+[
+  {
+    "id": "invoice_complete",
+    "schema": "invoice",
+    "text": "INVOICE\nInvoice number: 0017-A\nSupplier: Northbell Supply\nBill to: Example Workshop\nInvoice date: 2032-04-16\nSubtotal: 1,200.00\nTotal: USD 1,248.00\nCurrency: USD",
+    "expected": {
+      "invoice_number": ["found", "0017-A"],
+      "supplier": ["found", "Northbell Supply"],
+      "invoice_date": ["found", "2032-04-16"],
+      "invoice_total": ["found", "1248.00"],
+      "currency": ["found", "USD"]
+    }
+  },
+  {
+    "id": "invoice_conflict",
+    "schema": "invoice",
+    "text": "Invoice number: 0042\nSupplier: Oak Meter Company\nBill to: Lake Office\nInvoice date: 03/04/2032\nTotal: 52.00\nTotal: 62.00",
+    "expected": {
+      "invoice_number": ["found", "0042"],
+      "supplier": ["found", "Oak Meter Company"],
+      "invoice_date": ["ambiguous", null],
+      "invoice_total": ["ambiguous", null],
+      "currency": ["missing", null]
+    }
+  },
+  {
+    "id": "letter_complete",
+    "schema": "business_correspondence",
+    "text": "Dear Ms. Reyes,\nSubject: Change to loading hours\nDate: 16 April 2032\nReference: WK-104\nOur loading gate will close at 16:00.\nSincerely,\nMorgan Vale",
+    "expected": {
+      "sender": ["found", "Morgan Vale"],
+      "recipient": ["found", "Ms. Reyes"],
+      "date": ["found", "2032-04-16"],
+      "subject": ["found", "Change to loading hours"],
+      "reference_number": ["found", "WK-104"]
+    }
+  },
+  {
+    "id": "letter_missing_sender",
+    "schema": "business_correspondence",
+    "text": "Subject: Maintenance window\nTo: Operations Desk\nPlease keep the loading gate clear on Tuesday.",
+    "expected": {
+      "sender": ["missing", null],
+      "recipient": ["found", "Operations Desk"],
+      "date": ["missing", null],
+      "subject": ["found", "Maintenance window"],
+      "reference_number": ["missing", null]
+    }
+  }
+]

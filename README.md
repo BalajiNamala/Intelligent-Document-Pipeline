@@ -73,6 +73,47 @@ The [synthetic classification cases](evaluation/classification_cases.json) cover
 .\.venv\Scripts\python -B -m evaluation.run_classification --ocr
 ```
 
+## Structured extraction demo
+
+The optional extractor accepts the existing `DocumentResult` and a provider. By default, it uses the classifier to select the invoice or business correspondence schema. Provide an explicit schema to extract from a document whose type is already known. The extraction API and CLI retain their existing behavior.
+
+```python
+from document_pipeline import process_document
+from document_pipeline.openai_provider import OpenAIProvider
+from document_pipeline.structured_extraction import extract_structured, load_schema
+
+document = process_document("incoming/invoice.pdf")
+result = extract_structured(document, OpenAIProvider())
+print(result.status, result.required_unresolved, result.usage, result.latency_s)
+
+# Supply a schema explicitly when the document type is known.
+# schema = load_schema("document_pipeline/structured_schemas/invoice.json")
+# result = extract_structured(document, OpenAIProvider(model="gpt-6-luna"), schema)
+```
+
+The [invoice schema](document_pipeline/structured_schemas/invoice.json) and [correspondence schema](document_pipeline/structured_schemas/business_correspondence.json) declare field types, required fields, and regular expressions for the text surrounding a value. The generic engine sends the field list as a strict response schema. It validates the returned object locally, then resolves each verbatim quote against the stated page and checks that the surrounding source text supports that field. Accepted evidence includes the source document hash when available, the page number, the quote, and half-open offsets into the page's `raw_text`.
+
+Every field reports `found`, `missing`, `ambiguous`, or `unverified`. An unresolved field has a null accepted value. Verified alternatives remain visible for review. A missing required field or any ambiguous or unverified field makes the result `needs_review`. Automatic schema selection abstains on unknown types. Empty or incomplete sources and sources over 24,000 characters stop before the API call. Provider errors and malformed responses have separate outcomes.
+
+The invoice total opts into an independent local conflict check. It scans the extracted pages for complete decimal values on lines that match the existing total prefix and suffix. If it finds numerically distinct values, it returns `ambiguous` with exact quotes and offsets even when the provider returned only one value or an empty list. A single source value never fills a field or turns rejected evidence into an accepted value. Repeated spellings such as `52.0` and `52.00` count as one amount.
+
+The [OpenAI adapter](document_pipeline/openai_provider.py) reads `OPENAI_API_KEY` when called, defaults to `gpt-6-luna`, and uses one text-only Responses API request with strict structured output, a 60-second timeout, and a 2,500-token output cap. It records the returned model and input, output, and total tokens when available. Result timing includes provider-call latency and total structured-extraction latency. No SDK or other dependency is required.
+
+The demo expects English labeled fields. The sender rule allows blank lines between a recognized sign-off and the name. The quote must still reproduce those line breaks and any blank-line whitespace exactly. Amounts use decimal-point notation and optional comma grouping. Ambiguous slash dates remain unresolved, and a currency symbol alone cannot establish a currency code.
+
+The conflict scan covers same-line labeled amounts and compares numeric values. It can miss totals with damaged labels, multiline layouts, or equal amounts in different currencies. It can flag totals from an attachment that happens to use the same label. Other fields still depend on the provider to surface competing candidates. Source quotes ground results in the extracted text, where OCR errors may persist.
+
+### Live API evaluation
+
+Set `OPENAI_API_KEY` in the current shell. The commands below make billed requests for four synthetic cases each. Start with reference text to test candidate extraction, then use the optional OCR pass to measure the combined workflow. The harness supplies the labeled schema to isolate structured extraction from classification.
+
+```powershell
+.\.venv\Scripts\python -B -m evaluation.run_structured_extraction --model gpt-6-luna
+.\.venv\Scripts\python -B -m evaluation.run_structured_extraction --model gpt-6-luna --ocr
+```
+
+The evaluation prints per-field outcomes, available token usage and latency, accepted-field precision, and coverage of fields expected to have a value. Set `OPENAI_MODEL` or pass `--model` to select another Responses model that supports strict structured outputs. The local tests use fake providers and mocked HTTP responses, so they require no key.
+
 ## Development evaluation
 
 The [evaluation runner](evaluation/run_baseline.py) joins application results to the manifest **after extraction**. Its default evaluation covers 50 files and 54 expected page renditions. PNG and scanned PDF measurements refer to the same 18 underlying page images. Each run publishes into a fresh directory.
